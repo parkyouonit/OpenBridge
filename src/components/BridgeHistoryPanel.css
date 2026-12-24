@@ -1,0 +1,69 @@
+.shared-bridge-history {
+  background: #101824;
+  color: #e1e9ed;
+  border: 1px solid #34414c;
+  border-radius: 14px;
+  padding: 18px;
+  margin: 16px 0;
+  min-width: 0;
+}
+.shared-bridge-history header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.shared-bridge-history h2 {
+  font-size: 1.05rem;
+  margin: 0 0 4px;
+}
+.shared-bridge-history small {
+  color: #a9bace;
+}
+.shared-bridge-history article {
+  display: grid;
+  gap: 6px;
+  border-top: 1px solid #34414c;
+  margin-top: 12px;
+  padding: 12px 0;
+  overflow-wrap: anywhere;
+}
+.shared-bridge-history summary {
+  cursor: pointer;
+}
+.shared-bridge-history details p {
+  margin: 6px 0;
+}
+.shared-bridge-history button {
+  color: inherit;
+  background: #19283a;
+  border: 1px solid #4b6076;
+  padding: 9px;
+  border-radius: 8px;
+}
+.shared-bridge-history a {
+  color: #b5ffda;
+}
+
+.shared-bridge-history .ccip-pending { margin: 4px 0; }
+.shared-bridge-history .ccip-pending button {
+  min-height: 44px; padding: 9px 13px; font: inherit; font-size: .92rem; cursor: pointer;
+}
+.shared-bridge-history .ccip-pending > button,
+.shared-bridge-history .ccip-release button:last-child {
+  color: #ffdaa0; border-color: #836439; background: #322b21;
+}
+.shared-bridge-history .ccip-pending button:disabled { opacity: .5; cursor: default; }
+.shared-bridge-history .ccip-release {
+  margin-top: 9px; padding: 14px; background: #15232c; border-radius: 12px;
+  border: 1px solid #415762; display: grid; gap: 10px; font-size: .94rem; line-height: 1.5;
+}
+.shared-bridge-history .ccip-release p { margin: 0; color: #c5d1d9; }
+.shared-bridge-history .ccip-release p[role="alert"] { color: #ffb3a2; }
+.shared-bridge-history .ccip-release label { display: flex; align-items: flex-start; gap: 10px; padding: 8px 0; cursor: pointer; }
+.shared-bridge-history .ccip-release input[type="checkbox"] {
+  flex: 0 0 auto; width: 20px; height: 20px; margin: 1px 0; min-height: 0; padding: 0; accent-color: #83e5c9;
+}
+.shared-bridge-history .ccip-release > div { display: flex; flex-wrap: wrap; gap: 8px; }
+.shared-bridge-history .ccip-release button { flex: 1 1 auto; }
+.shared-bridge-history article[id] { scroll-margin-block: 100px; }

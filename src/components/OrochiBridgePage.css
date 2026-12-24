@@ -1,0 +1,11 @@
+.orochi-page { max-width: 640px; }
+.orochi-nav, .orochi-details > div { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.orochi-nav { margin-bottom: 26px; }
+.orochi-page a { color: #a7e6d7; }
+.orochi-page .bridge-transfer-mode { margin: 20px 0 12px; }
+.orochi-details { display: grid; gap: 10px; margin-top: 14px; font-size: 13px; color: #b5c9cc; }
+.orochi-details b, .orochi-details code { text-align: right; overflow-wrap: anywhere; min-width: 0; }
+.orochi-details code { font-size: 11px; }
+.orochi-details p { margin: 0; line-height: 1.55; }
+.orochi-details button { justify-self: start; border: 1px solid #31524f; border-radius: 8px; background: #102522; color: #b4e8da; padding: 8px 12px; }
+.orochi-page .bridge-status-message { font-size: 12px; overflow-wrap: anywhere; }

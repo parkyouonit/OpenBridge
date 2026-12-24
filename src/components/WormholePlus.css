@@ -1,0 +1,13 @@
+.wh-tabs{display:grid;grid-template-columns:1fr 1.5fr .72fr 1.12fr;gap:4px;margin:16px 0 10px}
+.wh-tabs button,.wh-plus .wh-wallet button,.wh-plus .wh-flip{border:1px solid var(--edge);border-radius:11px;background:#14212a;color:var(--ink);min-height:44px;font-size:14px;padding:6px 4px;cursor:pointer;font-weight:700}
+.wh-tabs button[aria-pressed=true]{color:var(--accent);border-color:var(--accent);background:#16352f}
+.wh-tabs button:disabled,.wh-plus button:disabled{opacity:.56;cursor:default}
+.wh-plus .wh-wallet,.wh-plus .wh-address{display:grid;gap:6px;min-width:0;font-size:14px}
+.wh-plus .wh-wallet{padding:12px;background:#0e171e;border-radius:12px}
+.wh-plus .wh-wallet button{width:100%;margin-top:4px}
+.wh-plus code,.wh-plus small,.wh-plus [role=status]{overflow-wrap:anywhere;white-space:normal}
+.wh-plus code{font-size:13px;line-height:1.5}
+.wh-plus .wh-flip{align-self:center;justify-self:center;padding-inline:14px}
+.wh-plus .li-box{min-width:0}
+.wh-plus .li-ctas button:only-child{grid-column:1/-1}
+@media(max-width:470px){.wh-tabs button{font-size:12px;letter-spacing:-.025em;padding-inline:2px}.wh-plus .ccip-pair:has([aria-expanded=true]){grid-template-columns:minmax(0,1fr)}}

@@ -1,0 +1,148 @@
+.zeta-form {
+  margin: 0 0 12px;
+}
+.zeta-main h2 {
+  font-size: 16px;
+  margin: 18px 0 10px;
+}
+.zeta-main code,
+.zeta-main label {
+  display: block;
+}
+.zeta-main code,
+.zeta-main dd {
+  overflow-wrap: anywhere;
+}
+.zeta-main code {
+  font-size: 12px;
+  color: #c6dddd;
+}
+.zeta-main :is(label, .ccip-picker > span, dt) {
+  font-size: 13px;
+  color: var(--muted-text);
+}
+.zeta-main button:not(.bridge-primary-cta),
+.zeta-main select,
+.zeta-main input {
+  color: var(--ink);
+  background: #17232c;
+  padding: 11px 13px;
+  border: 1px solid #34454f;
+  border-radius: 11px;
+  font-size: 15px;
+  min-height: 46px;
+}
+.zeta-main input,
+.zeta-main select {
+  display: block;
+  width: 100%;
+  margin: 6px 0 10px;
+  font-size: 16px;
+}
+.zeta-main input[inputmode='decimal'] {
+  font-size: 25px;
+  letter-spacing: -0.5px;
+}
+.zeta-main dl {
+  display: grid;
+  grid-template-columns: minmax(120px, 32%) minmax(0, 1fr);
+  gap: 12px;
+  margin: 0;
+  padding: 16px 0;
+  border-top: 1px solid var(--edge);
+}
+.zeta-main dd {
+  margin: 0;
+}
+.zeta-main [role='status'] {
+  margin: 12px 0 0;
+  color: #dfcfaf;
+}
+.ccip-pair,
+.zeta-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.ccip-pair .ccip-picker {
+  min-width: 0;
+  margin-bottom: 0;
+}
+.ccip-picker > button {
+  align-items: center;
+  text-align: left;
+  gap: 3px;
+}
+.zeta-main .ccip-sign-steps {
+  margin: 0;
+  font-size: 13px;
+  border-radius: 4px 10px 10px 4px;
+}
+.zeta-main .zeta-actions button {
+  font-size: 14px;
+  margin-top: 12px;
+  padding: 10px;
+}
+@media (max-width: 540px) {
+  .ccip-pair {
+    gap: 8px;
+  }
+  .ccip-pair:has([aria-expanded='true']) {
+    grid-template-columns: 1fr;
+  }
+  .zeta-main dl {
+    grid-template-columns: minmax(88px, 30%) minmax(0, 1fr);
+    gap: 12px 10px;
+    font-size: 13px;
+  }
+  .zeta-main :is(dt, label, .ccip-picker > span) {
+    font-size: 12px;
+  }
+  .zeta-main .ccip-picker > button {
+    font-size: 14px;
+    padding: 10px;
+  }
+  .zeta-actions {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
+.ccip-picker {
+  position: relative;
+  margin-bottom: 12px;
+}
+.ccip-picker > button {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 6px;
+}
+.ccip-picker-menu {
+  position: relative;
+  border: 1px solid var(--edge);
+  border-radius: 8px;
+  background: #0c1419;
+  padding: 8px;
+}
+.ccip-picker-menu [role='listbox'] {
+  max-height: 240px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.ccip-picker-menu [role='option'] {
+  display: block;
+  text-align: left;
+  width: 100%;
+  border: 0;
+  min-height: 44px;
+}
+.ccip-picker-menu [data-active='true'],
+.ccip-picker-menu [role='option']:hover {
+  background: #243f41;
+}
+.ccip-sign-steps {
+  margin: 16px 0;
+  padding: 12px;
+  border-left: 3px solid #9af2c8;
+  background: #142824;
+}

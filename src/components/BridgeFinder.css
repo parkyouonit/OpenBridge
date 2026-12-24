@@ -1,0 +1,161 @@
+.finder-stages .finder-line+.finder-line,.finder-stages p+.finder-line {border-top:1px solid var(--line);padding:12px 0;gap:10px}
+.finder-stages b {font-size:14px;overflow-wrap:anywhere}
+.finder-stages small {display:block;margin-top:4px}
+.finder-stages .finder-next {white-space:nowrap;flex-shrink:0}
+.bridge-shell .finder-form,.finder-route,.finder-tools,.finder-empty {
+  background:var(--panel);
+  border:1px solid var(--edge);
+  border-radius:18px;
+  min-width:0;
+}
+.bridge-shell .finder-form {margin:16px 0 0;padding:18px 20px 10px}
+.finder-line,.finder-token summary,.finder-route footer,.finder-return {
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.finder-line,.finder-return {justify-content:space-between}
+.bridge-shell .finder-line h2 {font-size:17px;line-height:1.4;margin:0;letter-spacing:-.025em}
+.finder-line h2 span {color:var(--accent);margin-left:3px;font-size:15px}
+.finder-networks {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 36px minmax(0,1fr);
+  gap:10px;
+  margin:10px 0 0;
+}
+.finder-networks .ccip-picker {min-width:0}
+.finder-form :is(.ccip-picker>button,.ccip-picker-menu),.finder-route .ccip-picker>button {min-height:52px;font-weight:650}
+.finder-form .option-mark,.finder-route .option-mark {text-align:left;min-width:0}
+.finder-form .option-mark>span:last-child,.finder-route .option-mark>span:last-child {min-width:0}
+.bridge-shell .finder-form .finder-reverse {
+  margin-top:33px;padding:0;border-radius:50%;font-size:19px;
+  min-height:36px;height:36px;width:36px;color:var(--accent);background:#132522;
+}
+.bridge-shell .finder-form .finder-mode,.bridge-shell .finder-return button {
+  border:0;background:none;color:var(--accent);padding:5px 0;font-size:13px;
+  font-weight:600;min-height:36px;
+}
+.finder-address,.finder-token code {
+  font-size:12px;letter-spacing:-.01em;overflow-wrap:anywhere;user-select:all;
+  color:#becdd4;font-family:ui-monospace,Consolas,monospace;
+}
+.finder-address {margin:-4px 0 12px}
+.finder-form .catalog-sync {border-top:1px solid var(--edge);padding-top:8px;margin:0;font-size:12px}
+.bridge-shell .finder-form .catalog-sync button {min-height:35px;font-size:12px;padding:6px 10px}
+.finder-results {margin:22px 0}
+.finder-results h3 {font-size:14px;margin:18px 2px 10px;color:var(--muted-text)}
+.finder-results>.finder-line {padding:0 2px;margin-bottom:12px}
+.finder-route {margin-bottom:10px;border-radius:15px;padding:16px 18px;transition:border-color .15s}
+.finder-route:focus-within,.finder-route:hover,.bridge-shell .finder-reverse:enabled:hover {border-color:#66ab98}
+.finder-route .finder-line strong {font-size:16px}
+.finder-method {display:inline-block;color:var(--accent);margin-left:8px;font-size:12px}
+.finder-route p,.finder-results small,.finder-route footer,.finder-hint,.finder-empty,.finder-return span {
+  color:var(--muted-text);font-size:13px;line-height:1.5;
+}
+.finder-route p {margin:4px 0 0}
+.bridge-shell .finder-next {
+  flex:none;display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  border-radius:11px;padding:9px 17px;min-height:44px;background:var(--accent);border:1px solid transparent;
+  color:#0c2822;font-weight:750;font-size:14px;text-decoration:none;
+}
+.bridge-shell .finder-next:hover {background:#aff6df}
+.bridge-shell .finder-next.outside {color:#badfff;border-color:#3f5f73;background:#142536}
+.finder-route .zeta-main {margin-top:12px}
+.finder-token {border-top:1px solid var(--edge);margin-top:13px;padding-top:11px;font-size:13px}
+.finder-token summary {cursor:pointer;list-style:none;flex-wrap:wrap;gap:8px}
+.finder-token summary::-webkit-details-marker {display:none}
+.finder-token .bridge-mark {--size:24px;margin-right:3px}
+.finder-token summary>span:not(.bridge-mark) {color:var(--muted-text);font-size:12px}
+.finder-token summary>.finder-more {margin-left:auto}
+.finder-token .finder-more::after {content:' ⌄'}
+.finder-token[open] .finder-more::after {content:' ⌃'}
+.finder-token>div {margin-top:10px}
+.finder-token code {display:block}
+.finder-route footer {margin-top:12px;flex-wrap:wrap;font-size:12px}
+.finder-route footer a {color:var(--accent);text-underline-offset:3px}
+.finder-hint {margin:12px 3px 0}
+.finder-empty {text-align:center;padding:30px 18px}
+.finder-tools {padding:12px 16px;margin-top:12px}
+.finder-tools summary {cursor:pointer;color:#cfe5e2;padding:3px 0}
+.finder-tools>div {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0 4px}
+.finder-tools button {
+  color:var(--ink);border:1px solid #34454f;background:#17232c;min-height:44px;
+  border-radius:10px;font-size:13px;padding:8px 12px;text-align:left;
+}
+.finder-tools button:hover {border-color:var(--accent)}
+.finder-return {margin-top:12px}
+.finder-return button:disabled,.finder-form button:disabled,.finder-route button:disabled,.finder-tools button:disabled {opacity:.5;cursor:default}
+@media(max-width:560px){
+  .bridge-shell .finder-form,.finder-route {padding:14px}
+  .bridge-shell .finder-form {padding-bottom:9px}
+  .finder-networks {grid-template-columns:minmax(0,1fr) 30px minmax(0,1fr);gap:6px}
+  .bridge-shell .finder-form .finder-reverse {width:30px;min-height:30px;height:30px;margin-top:35px}
+  .bridge-shell .finder-form .ccip-picker>button {padding:8px;gap:3px;font-size:14px}
+  .finder-networks .option-mark {gap:5px}
+  .finder-results {margin:18px 0}
+  .finder-route p,.finder-hint,.finder-address,.finder-results small,.finder-token code {font-size:12px}
+  .finder-address {letter-spacing:-.03em}
+  .bridge-shell .finder-next {font-size:13px;padding:8px 12px}
+  .finder-token summary {gap:6px}
+  .finder-route .finder-line strong {font-size:15px}
+  .finder-route .finder-method {display:block;margin:3px 0 0}
+  .finder-tools>div {grid-template-columns:minmax(0,1fr)}
+}
+.finder-preview {margin-top:10px}
+.finder-preview input {min-width:0;width:100%;flex:1;border:1px solid #455563;background:#101c25;color:#f2f6fa;border-radius:11px;padding:11px 12px;font-size:16px}
+.finder-preview input::placeholder {color:#acb8c0}
+.finder-preview p,.finder-stages small {overflow-wrap:anywhere}
+
+.finder-index {margin:18px 0 12px}
+.finder-index>summary {cursor:pointer;font-size:15px;font-weight:650}
+.finder-index small {font-weight:400;font-size:12px;color:var(--muted-text);margin-left:4px}
+.finder-index select {background:#101c25;color:#eef7fa;font:inherit;font-size:14px;border:1px solid #455563;border-radius:11px;min-height:44px;padding:0 7px;max-width:46%}
+.finder-index .review-item {width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--edge);padding:12px 0;font-size:14px;color:inherit;overflow-wrap:anywhere}
+.finder-index .review-item:hover {color:var(--accent)}
+.finder-index .review-item small:last-child {display:block;margin:4px 0 0}
+.finder-index p,.review-note p {font-size:13px;line-height:1.6;margin:8px 0 12px;color:var(--muted-text);overflow-wrap:anywhere}
+.review-state {white-space:nowrap;color:var(--accent);font-size:13px}
+.finder-line h2 span.none,.review-state.none {color:#c7d1de}
+.finder-line h2 span:is(.pending,.quote,.access),.review-state:is(.pending,.quote,.access) {color:#ffcd85}
+.review-note {margin:0 0 12px;padding:13px 16px;background:#10211f;border-left:3px solid var(--accent);border-radius:5px 12px 12px 5px}
+.review-note.none {background:#181e27;border-color:#8391a2}
+.review-note:is(.pending,.quote,.access) {background:#251f17;border-color:#d9ac68}
+.review-note p:last-child {margin-bottom:0}
+.review-note .finder-token {margin-top:6px;padding-top:9px}
+.review-note .finder-token code {margin:6px 0 0}
+#finder-title {scroll-margin-top:25px}
+.finder-form>.finder-line {margin-bottom:12px}
+.coin-shortcuts,.coin-destinations,.bridge-shell .coin-shortcuts button,.bridge-shell .finder-form .coin-convert {
+  display:flex;align-items:center;gap:6px;flex-wrap:wrap
+}
+.coin-shortcuts {margin:-3px 0 14px}
+.bridge-shell .coin-shortcuts button {
+  min-height:36px;font-size:13px;font-weight:600;padding:6px 10px;border-radius:20px;
+  background:#15232d;border:1px solid var(--edge);color:#eaf5f6
+}
+.bridge-shell .coin-shortcuts .bridge-mark {width:18px;height:18px;flex-basis:18px}
+.bridge-shell .coin-shortcuts button:hover,.bridge-shell .finder-form .coin-convert:hover {border-color:var(--accent)}
+.coin-destinations {justify-content:space-between;font-size:12px;color:var(--muted-text);margin:-7px 0 6px}
+.bridge-shell .finder-form .coin-convert {
+  justify-content:space-between;width:100%;padding:10px 12px;border-radius:12px;border:1px solid #33514b;
+  background:#102622;color:var(--accent);font-size:13px;font-weight:600;margin-bottom:12px
+}
+.finder-networks:has([aria-expanded=true]) {grid-template-columns:minmax(0,1fr)}
+.finder-networks:has([aria-expanded=true]) .finder-reverse {display:none}
+.bridge-shell .finder-networks .ccip-picker-menu .picker-detail {white-space:normal;overflow-wrap:anywhere;line-height:1.5}
+@media(max-width:560px) {
+  .bridge-shell .coin-shortcuts button {padding:5px 7px;gap:4px;font-size:12px}
+  .coin-shortcuts {gap:5px}
+}
+@media(max-width:425px) {
+  .coin-shortcuts {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+  .bridge-shell .coin-shortcuts button {min-width:0;padding:5px 1px;justify-content:center;gap:2px;flex-wrap:nowrap}
+  .bridge-shell .coin-shortcuts .bridge-mark {width:15px;height:15px;flex-basis:15px}
+}
+@media(max-width:359px) {
+  .bridge-shell .coin-shortcuts button {flex-direction:column;font-size:11px}
+}
+@media(max-width:385px){
+  .finder-networks {grid-template-columns:minmax(0,1fr)}
+  .bridge-shell .finder-form .finder-reverse {margin:-7px auto;transform:rotate(90deg)}
+}

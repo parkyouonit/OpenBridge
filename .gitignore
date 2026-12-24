@@ -1,0 +1,13 @@
+node_modules/
+dist/
+release-*/
+.env*
+!.env.example
+/.openai/
+/HANDOFF.md
+*.zip
+*.log
+*.pem
+*.sqlite*
+*.key
+*.bak

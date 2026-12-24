@@ -1,0 +1,41 @@
+.bridge-shell .asset-info,.bridge-shell .asset-filter,.bridge-shell .asset-selected,.bridge-shell .asset-option>span {
+  display:flex;flex-wrap:wrap;gap:5px 8px;align-items:center;min-width:0;line-height:1.45;
+  color:var(--muted-text,#adc0c9);font-size:12px;font-weight:500;white-space:normal;overflow-wrap:anywhere
+}
+.bridge-shell .asset-option {display:grid;gap:7px;min-width:0;width:100%}
+.bridge-shell .asset-option>span,.bridge-shell .asset-filter,.bridge-shell .asset-selected {justify-content:space-between}
+.bridge-shell .asset-option .option-mark {color:#ecf7fa;font-size:14px;font-weight:650}
+.bridge-shell .asset-option .picker-detail {flex:1 1 95px;min-width:0;line-height:1.4;white-space:normal}
+.bridge-shell .asset-selected {margin:7px 0 2px}
+.bridge-shell .asset-filter {margin:6px 0}
+.bridge-shell .asset-info {gap:4px 6px}
+.bridge-shell .asset-info a {color:inherit;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.bridge-shell .asset-option .asset-info {font-size:11px}
+.bridge-shell .issue-badge {
+  display:inline-flex;align-items:center;flex:none;padding:3px 7px;border-radius:6px;
+  font-size:11px;font-weight:700;line-height:1.4;white-space:nowrap;letter-spacing:0
+}
+.bridge-shell .issue-badge.official {background:#123e35;color:#9bf4d2}
+.bridge-shell .issue-badge.bridge {background:#183451;color:#afdafd}
+.bridge-shell .issue-badge.unknown {background:#49351c;color:#ffdb9d}
+.bridge-shell .asset-question {display:grid;place-items:center;border:1px dashed #dbc49c;
+  color:#ffdb9d;font-style:normal;width:23px;height:23px;border-radius:50%;flex:none}
+.bridge-shell .asset-balance {color:#d7e8ed;min-width:0;font-size:12px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.bridge-shell .asset-balance button,.bridge-shell button.asset-toggle {
+  display:inline-flex;gap:6px;align-items:center;justify-content:center;background:none;color:#cedde4;
+  width:auto;min-height:32px;padding:3px 2px;border:0;border-radius:5px;font-size:12px;font-weight:600;line-height:1.4
+}
+.bridge-shell .asset-balance button {font-size:18px;color:var(--accent);width:31px}
+.bridge-shell .asset-toggle i {display:flex;background:#364955;border-radius:12px;width:32px;box-sizing:border-box;padding:3px}
+.bridge-shell .asset-toggle i:after {content:"";width:14px;height:14px;background:#dbe5ea;border-radius:50%}
+.bridge-shell .asset-toggle[aria-checked=true] {color:#ffdb9d}
+.bridge-shell .asset-toggle[aria-checked=true] i {background:#8f5f20;justify-content:flex-end}
+.bridge-shell .asset-toggle[aria-checked=true] i:after {background:#ffdb9d}
+.bridge-shell .asset-guide {font-size:12px;line-height:1.65;color:var(--muted-text)}
+.bridge-shell .asset-guide summary {cursor:pointer;padding:6px 0}
+.bridge-shell .asset-guide p {margin:5px 0 10px}
+.bridge-shell .asset-guide+.finder-address {margin-top:8px}
+.bridge-shell .finder-route>.asset-info,.bridge-shell .li-box>.asset-info,.bridge-shell .bridge-transfer-card>.asset-info {margin:8px 0}
+.bridge-shell .ccip-picker-menu:has(.asset-option) [role=listbox] {max-height:min(360px,46dvh)}
+.bridge-shell .ccip-picker-menu [role=option]:has(.asset-option) {padding:10px 8px;border-bottom:1px solid var(--edge)}
+.bridge-shell .asset-note {color:#ffdb9d;font-size:13px;line-height:1.6}

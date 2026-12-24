@@ -1,0 +1,29 @@
+.chz-panel{padding:20px;background:var(--panel,#101820);border:1px solid var(--edge);border-radius:18px;margin:14px auto;color:var(--ink);font-size:15px;line-height:1.6;overflow-wrap:anywhere}
+.chz-panel header,.chz-pair b,.chz-pair,.chz-panel .chz-input,.chz-panel .chz-custom,.chz-summary p{display:flex;align-items:center;gap:10px}
+.chz-panel header,.chz-pair,.chz-summary p{justify-content:space-between}
+.chz-panel header strong{font-size:20px}
+.chz-panel header span,.chz-summary strong,.chz-panel a,.chz-panel .chz-edit{color:var(--accent)}
+.chz-pair{background:#15232e;padding:14px 16px;border-radius:12px;margin:16px 0}
+.chz-pair b{gap:7px;font-size:16px}
+.chz-panel small,.chz-panel code{display:block;color:var(--muted-text);font-size:13px;line-height:1.5;margin:4px 0}
+.chz-panel code{font-size:13px;user-select:all;overflow-wrap:anywhere;color:#c7d8e3}
+.chz-panel .chz-input,.chz-panel .chz-address input{padding:12px 14px;background:#14212c;color:var(--ink);border:1px solid #354653;border-radius:12px;width:100%;margin:6px 0}
+.chz-panel .chz-input input{min-width:0;flex:1;background:none;border:none;color:var(--ink);padding:0;font-size:23px}
+.chz-panel .chz-address input{font-size:16px}
+.chz-panel .chz-input b{max-width:45%;overflow-wrap:anywhere}
+.chz-panel .chz-pair>div{min-width:0;overflow-wrap:anywhere}
+.chz-panel .chz-summary>.chz-address{display:block}
+.chz-panel .chz-custom{margin:18px 0 10px;cursor:pointer}
+.chz-panel .chz-custom input{height:19px;width:19px;accent-color:var(--accent)}
+.chz-panel .chz-summary,.chz-entry{border-top:1px solid var(--edge);margin-top:13px;padding-top:10px}
+.chz-panel .chz-summary p{font-size:14px;margin:5px 0}
+.chz-panel .chz-summary b,.chz-panel .chz-summary strong{max-width:62%;text-align:right}
+.chz-panel .chz-edit{background:none;border:0;padding:8px 0}
+.chz-panel [role=alert]{color:#ffb8aa;margin:10px 0}
+.chz-panel [role=status]{color:var(--accent)}
+.chz-panel .bridge-primary-cta{margin:16px 0 8px;min-height:50px;width:100%;background:var(--accent);color:#0c2822;font-weight:750;font-size:16px;border:none;border-radius:13px}
+.chz-panel button:disabled{opacity:.52;cursor:not-allowed}
+.chz-panel details{margin-top:12px;font-size:14px}
+.chz-panel summary{cursor:pointer;color:#bdd2dd;padding:4px 0}
+.chz-panel a{display:inline-block;margin-right:16px;padding:5px 0}
+@media(max-width:468px){.chz-panel{padding:15px}.chz-pair{padding:10px;gap:6px}.chz-pair b{font-size:14px;flex-wrap:wrap}.chz-pair .bridge-mark{--size:21px}}

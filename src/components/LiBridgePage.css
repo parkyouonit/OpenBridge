@@ -1,0 +1,62 @@
+.bridge-shell .li-shell {
+  display: grid; gap: 14px; min-width: 0; margin-top: 14px;
+  color: var(--ink); font-size: .95rem; line-height: 1.45;
+}
+.li-modes, .li-filters, .li-ctas { display:flex; gap: 6px; }
+.bridge-shell .li-shell .li-modes button { flex:1; background:transparent; border:0;
+  border-bottom: 2px solid var(--edge); border-radius:0; color:var(--muted-text); font-weight:700; }
+.bridge-shell .li-shell .li-modes [aria-pressed=true] { color:var(--accent); border-color:var(--accent); }
+.bridge-shell .li-shell .li-filters button {
+  flex: 1 1 auto; font-weight: 600; font-size:14px; min-height:40px;
+  padding: 8px 5px; color:var(--muted-text); border-radius: 10px;
+}
+.bridge-shell .li-shell .li-filters [aria-pressed=true] { border-color: #529682; background:#17382f; color:#9aefd6; }
+.li-shell .li-box, .li-shell .li-details {
+  background:#101b21; padding:16px; border:1px solid #2b3d47; border-radius: 16px;
+  display:grid; gap: 13px; min-width:0;
+}
+.li-shell .li-box input[aria-label="보낼 수량"] { margin-top:7px; font-size:1.35rem; font-weight:600; }
+.bridge-shell .li-shell .li-box .ccip-picker { margin:0; min-width:0; }
+.li-shell .ccip-picker > button { width:100%; }
+.li-shell .ccip-picker > button > span:first-child { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.li-shell .ccip-picker-menu { overflow-wrap:anywhere; }
+.li-shell .ccip-picker-menu .picker-detail { white-space:normal; }
+.li-shell .li-divider { display:flex; align-items:center; justify-content:center; margin:-23px auto; z-index:1; }
+.bridge-shell .li-shell .li-divider button { min-height:36px; padding:6px 16px; border-radius:20px; font-size:.83rem; color:var(--accent); }
+.li-shell .li-address, .li-shell .li-toolbar { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:6px; color:#afc4cd; font-size: .89rem; }
+.li-shell .li-address code { color:var(--ink); font-size:.83rem; }
+.bridge-shell .li-shell .li-toolbar select { width:auto; min-height:40px; margin:0; font-size:14px; padding-block:6px; }
+.li-shell .li-details { gap:4px; }
+.li-shell .li-details > div:first-child { display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--edge); padding-bottom:10px; margin-bottom:8px; }
+.li-shell .li-output { color:var(--accent); font-size:1.22rem; overflow-wrap:anywhere; }
+.li-shell .li-details dl { display:grid; grid-template-columns:minmax(80px,27%) minmax(0,1fr); gap:10px; margin:10px 0 0; font-size:.88rem; }
+.li-shell .li-details dd { overflow-wrap:anywhere; }
+.li-shell .li-ctas button { flex:1; min-height:48px; white-space:normal; overflow-wrap:anywhere; }
+.li-shell button:disabled { opacity:.5; cursor:not-allowed; }
+.bridge-shell .li-shell p { margin:0; overflow-wrap:anywhere; font-size:.9rem; }
+@media(max-width:540px) {
+  .bridge-shell .li-shell .li-box,.bridge-shell .li-shell .li-details { padding:13px 11px; }
+  .bridge-shell .li-shell .li-filters button { font-size:13px; }
+  .li-shell .li-ctas { flex-wrap:wrap; }
+  .li-shell .li-ctas button { flex-basis:100%; }
+  .li-shell .li-address { display:grid; grid-template-columns:minmax(0,1fr); }
+  .li-shell .li-toolbar { font-size:.8rem; }
+}
+
+.li-shell .official-directions {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));}
+.li-shell .official-note,.li-shell .official-tasks {margin:16px 0;font-size:.88rem;line-height:1.5}
+.official-note strong,.official-tasks>strong {color:var(--accent)}
+.official-note p {margin:6px 0}
+.official-note small,.official-tasks small {color:var(--muted-text);overflow-wrap:anywhere;display:block}
+.official-tasks .li-box {margin:12px 0}
+.official-tasks button {width:100%;min-height:44px;margin-top:8px}
+.official-tasks dl {display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:6px;overflow-wrap:anywhere}
+.official-tasks dd {margin:0}
+
+.official-token-count { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:4px; color:var(--muted-text); font-size:.8rem; }
+.official-token-count strong {color:var(--ink);font-size:.88rem}
+.official-pair {display:grid; margin:10px 0; gap:4px; padding:12px; background:#101b21; border:1px solid var(--edge);border-radius:12px;}
+.official-pair code {overflow-wrap:anywhere; font-size:.83rem; line-height:1.55;user-select:all}
+.official-pair span {color:var(--muted-text);font-size:.8rem}
+.official-pair small,.official-pair code+span {margin-top:6px}
+.bridge-shell .li-shell button[role=option][aria-disabled=true]{color:var(--muted-text);opacity:.8}

@@ -1,0 +1,432 @@
+{
+  "1": {
+    "symbol": "ETH",
+    "decimals": 18,
+    "rpc": ["https://ethereum-rpc.publicnode.com", "https://ethereum.reth.rs/rpc"],
+    "explorer": "https://etherscan.io"
+  },
+  "10": {
+    "symbol": "ETH",
+    "decimals": 18,
+    "rpc": ["https://optimism-rpc.publicnode.com", "https://mainnet.optimism.io"],
+    "explorer": "https://optimistic.etherscan.io"
+  },
+  "25": {
+    "symbol": "CRO",
+    "decimals": 18,
+    "rpc": ["https://evm.cronos.org"],
+    "explorer": "https://explorer.cronos.org"
+  },
+  "30": {
+    "symbol": "RBTC",
+    "decimals": 18,
+    "rpc": ["https://public-node.rsk.co"],
+    "explorer": "https://explorer.rsk.co"
+  },
+  "50": {
+    "symbol": "XDC",
+    "decimals": 18,
+    "rpc": ["https://rpc.xdcrpc.com"],
+    "explorer": "https://xdcscan.com"
+  },
+  "56": {
+    "symbol": "BNB",
+    "decimals": 18,
+    "rpc": ["https://bsc-rpc.publicnode.com", "https://56.rpc.thirdweb.com"],
+    "explorer": "https://bscscan.com"
+  },
+  "100": {
+    "symbol": "XDAI",
+    "decimals": 18,
+    "rpc": ["https://rpc.gnosischain.com"],
+    "explorer": "https://gnosisscan.io"
+  },
+  "109": {
+    "symbol": "BONE",
+    "decimals": 18,
+    "rpc": ["https://rpc.shibrpc.com"],
+    "explorer": "https://shibariumscan.io"
+  },
+  "130": {
+    "symbol": "ETH",
+    "decimals": 18,
+    "rpc": ["https://mainnet.unichain.org/"],
+    "explorer": "https://uniscan.xyz"
+  },
+  "137": {
+    "symbol": "POL",
+    "decimals": 18,
+    "rpc": ["https://polygon-bor-rpc.publicnode.com", "https://polygon.drpc.org"],
+    "explorer": "https://polygonscan.com"
+  },
+  "143": {
+    "symbol": "MON",
+    "decimals": 18,
+    "rpc": ["https://rpc.monad.xyz", "https://rpc1.monad.xyz"],
+    "explorer": "https://monadscan.com"
+  },
+  "146": {
+    "symbol": "S",
+    "decimals": 18,
+    "rpc": ["https://rpc.soniclabs.com"],
+    "explorer": "https://sonicscan.org"
+  },
+  "177": {
+    "symbol": "HSK",
+    "decimals": 18,
+    "rpc": ["https://mainnet.hsk.xyz"],
+    "explorer": "https://hashkey.blockscout.com"
+  },
+  "196": {
+    "symbol": "OKB",
+    "decimals": 18,
+    "rpc": ["https://xlayerrpc.okx.com"],
+    "explorer": "https://www.oklink.com/xlayer"
+  },
+  "204": {
+    "symbol": "BNB",
+    "decimals": 18,
+    "rpc": ["https://opbnb-mainnet-rpc.bnbchain.org"],
+    "explorer": "https://opbnb.bscscan.com"
+  },
+  "223": {
+    "symbol": "BTC",
+    "decimals": 18,
+    "rpc": ["https://rpc.bsquared.network"],
+    "explorer": "https://explorer.bsquared.network"
+  },
+  "232": {
+    "symbol": "GHO",
+    "decimals": 18,
+    "rpc": ["https://rpc.lens.xyz"],
+    "explorer": "https://explorer.lens.xyz"
+  },
+  "252": {
+    "symbol": "FRAX",
+    "decimals": 18,
+    "rpc": ["https://rpc.frax.com"],
+    "explorer": "https://fraxscan.com"
+  },
+  "295": {
+    "symbol": "HBAR",
+    "decimals": 18,
+    "rpc": ["https://mainnet.hashio.io/api"],
+    "explorer": "https://hashscan.io/mainnet"
+  },
+  "324": {
+    "symbol": "ETH",
+    "decimals": 18,
+    "rpc": ["https://mainnet.era.zksync.io"],
+    "explorer": "https://explorer.zksync.io/"
+  },
+  "388": {
+    "symbol": "zkCRO",
+    "decimals": 18,
+    "rpc": ["https://mainnet.zkevm.cronos.org"],
+    "explorer": "https://explorer.zkevm.cronos.org"
+  },
+  "480": {
+    "symbol": "ETH",
+    "decimals": 18,
+    "rpc": ["https://worldchain-mainnet.g.alchemy.com/public"],
+    "explorer": "https://worldscan.org"
+  },
+  "592": {
+    "symbol": "ASTR",
+    "decimals": 18,
+    "rpc": ["https://astar.api.onfinality.io/public"],
+    "explorer": "https://astar.subscan.io"
+  },
+  "964": {
+    "symbol": "TAO",
+    "decimals": 18,
+    "rpc": ["https://lite.chain.opentensor.ai"],
+    "explorer": "https://evm.taostats.io"
+  },
+  "988": {
+    "symbol": "USDT0",
+    "decimals": 18,
+    "rpc": ["https://rpc.stable.xyz"],
+    "explorer": "https://stablescan.xyz"
+  },
+  "999": {
+    "symbol": "HYPE",
+    "decimals": 18,
+    "rpc": ["https://rpc.hyperliquid.xyz/evm"],
+    "explorer": "https://hyperevmscan.io"
+  },
+  "1088": {
+    "symbol": "METIS",
+    "decimals": 18,
+    "rpc": [
+      "https://metis.rpc.hypersync.xyz",
+      "https://metis-pokt.nodies.app",
+      "https://api.blockeden.xyz/metis/67nCBdZQSH9z3YqDDjdm"
+    ],
+    "explorer": "https://explorer.metis.io"
+  },
+  "1111": {
+    "symbol": "WEMIX",
+    "decimals": 18,
+    "rpc": ["https://api.wemix.com"],
+    "explorer": "https://explorer.wemix.com"
+  },
+  "1116": {
+    "symbol": "CORE",
+    "decimals": 18,
+    "rpc": ["https://rpc.coredao.org"],
+    "explorer": "https://scan.coredao.org"
+  },
+  "1329": {
+    "symbol": "SEI",
+    "decimals": 18,
+    "rpc": ["https://evm-rpc.sei-apis.com/"],
+    "explorer": "https://seiscan.io"
+  },
+  "1672": {
+    "symbol": "PROS",
+    "decimals": 18,
+    "rpc": ["https://rpc.pharos.xyz"],
+    "explorer": "https://pharosscan.xyz"
+  },
+  "1750": {
+    "symbol": "ETH",
+    "decimals": 18,
+    "rpc": ["https://rpc.metall2.com"],
+    "explorer": "https://explorer.metall2.com"
+  },
+  "1868": {
+    "symbol": "ETH",
+    "decimals": 18,
+    "rpc": ["https://rpc.soneium.org"],
+    "explorer": "https://soneium.blockscout.com"
+  },
+  "2020": {
+    "symbol": "RON",
+    "decimals": 18,
+    "rpc": ["https://api.roninchain.com/rpc"],
+    "explorer": "https://app.roninchain.com"
+  },
+  "2741": {
+    "symbol": "ETH",
+    "decimals": 18,
+    "rpc": ["https://api.mainnet.abs.xyz"],
+    "explorer": "https://abscan.org"
+  },
+  "2818": {
+    "symbol": "ETH",
+    "decimals": 18,
+    "rpc": ["https://rpc.morphl2.io"],
+    "explorer": "https://explorer.morphl2.io"
+  },
+  "3343": {
+    "symbol": "ETH",
+    "decimals": 18,
+    "rpc": ["https://edge-mainnet.g.alchemy.com/public"],
+    "explorer": "https://edge-mainnet.explorer.alchemy.com"
+  },
+  "4200": {
+    "symbol": "BTC",
+    "decimals": 18,
+    "rpc": ["https://rpc.merlinchain.io"],
+    "explorer": "https://scan.merlinchain.io"
+  },
+  "4217": {
+    "symbol": "USD",
+    "decimals": 6,
+    "rpc": ["https://rpc.tempo.xyz"],
+    "explorer": "https://explore.tempo.xyz"
+  },
+  "4326": {
+    "symbol": "ETH",
+    "decimals": 18,
+    "rpc": ["https://mainnet.megaeth.com/rpc"],
+    "explorer": "https://mega.etherscan.io"
+  },
+  "4663": {
+    "symbol": "ETH",
+    "decimals": 18,
+    "rpc": ["https://rpc.mainnet.chain.robinhood.com"],
+    "explorer": "https://robinhoodchain.blockscout.com"
+  },
+  "5000": {
+    "symbol": "MNT",
+    "decimals": 18,
+    "rpc": ["https://rpc.mantle.xyz"],
+    "explorer": "https://mantlescan.xyz/"
+  },
+  "8217": {
+    "symbol": "KAIA",
+    "decimals": 18,
+    "rpc": ["https://public-en.node.kaia.io"],
+    "explorer": "https://kaiascan.io"
+  },
+  "8453": {
+    "symbol": "ETH",
+    "decimals": 18,
+    "rpc": ["https://base-rpc.publicnode.com", "https://mainnet.base.org"],
+    "explorer": "https://basescan.org"
+  },
+  "9745": {
+    "symbol": "XPL",
+    "decimals": 18,
+    "rpc": ["https://rpc.plasma.to"],
+    "explorer": "https://plasmascan.to"
+  },
+  "16661": {
+    "symbol": "0G",
+    "decimals": 18,
+    "rpc": ["https://evmrpc.0g.ai"],
+    "explorer": "https://chainscan.0g.ai"
+  },
+  "33139": {
+    "symbol": "APE",
+    "decimals": 18,
+    "rpc": ["https://rpc.apechain.com/http"],
+    "explorer": "https://apescan.io"
+  },
+  "34443": {
+    "symbol": "ETH",
+    "decimals": 18,
+    "rpc": ["https://mainnet.mode.network"],
+    "explorer": "https://modescan.io"
+  },
+  "36888": {
+    "symbol": "AB",
+    "decimals": 18,
+    "rpc": ["https://rpc.core.ab.org", "https://rpc1.core.ab.org"],
+    "explorer": "https://explorer.core.ab.org"
+  },
+  "36900": {
+    "symbol": "ADI",
+    "decimals": 18,
+    "rpc": ["https://rpc.adifoundation.ai"],
+    "explorer": "https://explorer.adifoundation.ai"
+  },
+  "42161": {
+    "symbol": "ETH",
+    "decimals": 18,
+    "rpc": ["https://arbitrum-one-rpc.publicnode.com", "https://arb1.arbitrum.io/rpc"],
+    "explorer": "https://arbiscan.io"
+  },
+  "42220": {
+    "symbol": "CELO",
+    "decimals": 18,
+    "rpc": ["https://forno.celo.org"],
+    "explorer": "https://celoscan.io"
+  },
+  "42793": {
+    "symbol": "XTZ",
+    "decimals": 18,
+    "rpc": ["https://node.mainnet.etherlink.com"],
+    "explorer": "https://explorer.etherlink.com"
+  },
+  "43111": {
+    "symbol": "ETH",
+    "decimals": 18,
+    "rpc": ["https://rpc.hemi.network/rpc"],
+    "explorer": "https://explorer.hemi.xyz"
+  },
+  "43114": {
+    "symbol": "AVAX",
+    "decimals": 18,
+    "rpc": ["https://avalanche-c-chain-rpc.publicnode.com", "https://api.avax.network/ext/bc/C/rpc"],
+    "explorer": "https://snowtrace.io"
+  },
+  "47763": {
+    "symbol": "GAS",
+    "decimals": 18,
+    "rpc": ["https://mainnet-1.rpc.banelabs.org", "https://mainnet-2.rpc.banelabs.org"],
+    "explorer": "https://xexplorer.neo.org"
+  },
+  "48900": {
+    "symbol": "ETH",
+    "decimals": 18,
+    "rpc": ["https://mainnet.zircuit.com"],
+    "explorer": "https://explorer.zircuit.com"
+  },
+  "57073": {
+    "symbol": "ETH",
+    "decimals": 18,
+    "rpc": ["https://rpc-gel.inkonchain.com", "https://rpc-qnd.inkonchain.com"],
+    "explorer": "https://explorer.inkonchain.com"
+  },
+  "59144": {
+    "symbol": "ETH",
+    "decimals": 18,
+    "rpc": ["https://rpc.linea.build"],
+    "explorer": "https://lineascan.build"
+  },
+  "60808": {
+    "symbol": "ETH",
+    "decimals": 18,
+    "rpc": ["https://rpc.gobob.xyz"],
+    "explorer": "https://explorer.gobob.xyz"
+  },
+  "68414": {
+    "symbol": "NXPC",
+    "decimals": 18,
+    "rpc": ["https://henesys-rpc.msu.io"],
+    "explorer": "https://subnets.avax.network/henesys"
+  },
+  "80094": {
+    "symbol": "BERA",
+    "decimals": 18,
+    "rpc": ["https://rpc.berachain.com"],
+    "explorer": "https://berascan.com"
+  },
+  "98866": {
+    "symbol": "PLUME",
+    "decimals": 18,
+    "rpc": ["https://rpc.plume.org"],
+    "explorer": "https://explorer.plume.org"
+  },
+  "102030": {
+    "symbol": "CTC",
+    "decimals": 18,
+    "rpc": ["https://mainnet3.creditcoin.network"],
+    "explorer": "https://creditcoin.blockscout.com"
+  },
+  "127001": {
+    "symbol": "G",
+    "decimals": 18,
+    "rpc": ["https://mainnet-rpc.gravity.xyz"],
+    "explorer": "https://mainnet-explorer.gravity.xyz"
+  },
+  "167000": {
+    "symbol": "ETH",
+    "decimals": 18,
+    "rpc": ["https://rpc.mainnet.taiko.xyz"],
+    "explorer": "https://taikoscan.io"
+  },
+  "200901": {
+    "symbol": "BTC",
+    "decimals": 18,
+    "rpc": ["https://rpc.bitlayer.org"],
+    "explorer": "https://www.btrscan.com"
+  },
+  "534352": {
+    "symbol": "ETH",
+    "decimals": 18,
+    "rpc": ["https://rpc.scroll.io"],
+    "explorer": "https://scrollscan.com"
+  },
+  "747474": {
+    "symbol": "ETH",
+    "decimals": 18,
+    "rpc": ["https://rpc.katana.network"],
+    "explorer": "https://katanascan.com"
+  },
+  "5734951": {
+    "symbol": "ETH",
+    "decimals": 18,
+    "rpc": ["https://rpc.jovay.io"],
+    "explorer": "https://explorer.jovay.io/l2"
+  },
+  "7777777": {
+    "symbol": "ETH",
+    "decimals": 18,
+    "rpc": ["https://rpc.zora.energy"],
+    "explorer": "https://explorer.zora.energy"
+  }
+}

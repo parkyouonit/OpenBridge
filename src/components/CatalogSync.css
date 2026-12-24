@@ -1,0 +1,5 @@
+.catalog-sync{display:flex;align-items:center;justify-content:space-between;gap:10px;min-width:0;margin:6px 0;color:var(--muted,#9eafb8);font-size:14px;line-height:1.45}
+.catalog-sync span{overflow-wrap:anywhere}
+.catalog-sync[data-warn=true] span{color:#efc795}
+.catalog-sync button{flex:none;font:inherit;font-weight:650;color:var(--accent,#8be4cb);cursor:pointer;border:1px solid var(--edge,#304450);padding:7px 11px;min-height:40px;border-radius:10px;background:#102027}
+.catalog-sync button:disabled{opacity:.52;cursor:default}

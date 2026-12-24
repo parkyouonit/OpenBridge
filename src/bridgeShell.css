@@ -1,0 +1,661 @@
+.bridge-shell {
+  --panel: #10171e;
+  --edge: #2a373f;
+  --muted-text: #9bb0b8;
+  --accent: #8ae3c7;
+  --ink: #e8f1f1;
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.5;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  background-color: #080d12;
+}
+.bridge-shell .bridge-starfield {
+  opacity: 0.22;
+}
+.bridge-shell::before {
+  background: radial-gradient(ellipse at 50% -12%, #163a383d, transparent 66%);
+}
+.shell-head,
+.bridge-shell .bridge-content {
+  width: min(680px, calc(100% - 32px));
+  margin-inline: auto;
+}
+.shell-head,
+.shell-head h1,
+.protocol-tools,
+.wallet-line,
+.wallet-modal,
+.bridge-shell .shared-bridge-history header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.shell-head {
+  height: 82px;
+}
+.shell-head h1 {
+  font-size: 27px;
+  font-weight: 800;
+  gap: 0;
+  letter-spacing: -1px;
+  margin: 0;
+}
+.shell-head h1 span,
+.bridge-shell .wallet-line .wallet-address:hover {
+  color: var(--accent);
+}
+.bridge-emblem {
+  display: inline-block;
+  width: 35px;
+  height: 28px;
+  position: relative;
+  margin-right: 8px;
+}
+.bridge-emblem::before,
+.bridge-emblem::after {
+  content: '';
+  height: 11px;
+  width: 22px;
+  position: absolute;
+  transform: rotate(-38deg);
+  border: 3px solid currentColor;
+  border-radius: 12px;
+}
+.bridge-emblem::before {
+  left: 0;
+  top: 9px;
+}
+.bridge-emblem::after {
+  top: 3px;
+  left: 8px;
+  color: #6fbbf2;
+}
+.bridge-shell .bridge-content {
+  padding: 0 0 max(48px, env(safe-area-inset-bottom));
+}
+.bridge-wallets {
+  margin: 14px 0 0;
+  background: #101a20;
+  border: 1px solid var(--edge);
+  border-radius: 16px;
+  padding: 0 16px;
+}
+.wallet-line {
+  min-height: 70px;
+  padding: 9px 0;
+}
+.wallet-line + .wallet-line,
+.wallet-full {
+  border-top: 1px solid var(--edge);
+}
+.wallet-label {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  line-height: 1.45;
+}
+.wallet-label small {
+  font-size: 12px;
+  color: var(--muted-text);
+}
+.wallet-icon {
+  position: relative;
+  width: 32px;
+  height: 32px;
+  flex: none;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  background: #273757;
+  color: #bbcfff;
+}
+.wallet-icon.sol {
+  background: #183f3c;
+  color: #95eed5;
+}
+.wallet-icon.online::after {
+  content: '';
+  position: absolute;
+  border: 2px solid #101a20;
+  background: var(--accent);
+  height: 8px;
+  width: 8px;
+  border-radius: 50%;
+  right: -2px;
+  bottom: -1px;
+}
+.wallet-line button,
+.protocol-tools button,
+.wallet-modal button,
+.bridge-shell .shared-bridge-history button,
+.bridge-shell .orochi-details button {
+  color: var(--accent);
+  border: 1px solid #355651;
+  background: #172e2d;
+  border-radius: 10px;
+  font-size: 13px;
+  min-height: 40px;
+  padding: 8px 13px;
+  font-weight: 650;
+  cursor: pointer;
+}
+.wallet-line .wallet-other,
+.wallet-line .wallet-address {
+  background: none;
+  border: none;
+  color: var(--muted-text);
+  padding-inline: 0;
+}
+.wallet-line .wallet-address {
+  font:
+    13px ui-monospace,
+    Consolas,
+    monospace;
+  color: var(--ink);
+}
+.wallet-line .wallet-address::after {
+  content: ' ⌄';
+}
+.wallet-full code,
+.bridge-shell .shared-bridge-history code {
+  display: block;
+  overflow-wrap: anywhere;
+  color: #b8d7d4;
+  font-size: 12px;
+}
+.bridge-wallets p,
+.wallet-modal p,
+.test-note {
+  margin: 0;
+  padding: 10px 0;
+  color: var(--muted-text);
+  font-size: 13px;
+}
+.bridge-wallets [role='alert'],
+.bridge-shell [role='alert'] {
+  color: #ffbaa5;
+}
+.wallet-overlay {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  align-items: center;
+  justify-items: center;
+  background: #03090ece;
+  z-index: 120;
+  padding: 14px;
+  overflow: auto;
+}
+.wallet-modal {
+  background: #111d23;
+  border: 1px solid #375653;
+  color: #e1f4f0;
+  padding: 24px;
+  flex-direction: column;
+  border-radius: 20px;
+  text-align: center;
+  max-width: 390px;
+}
+.wallet-modal h2 {
+  margin: 0;
+  font-size: 19px;
+}
+.wallet-modal a {
+  color: #9be2d2;
+  padding: 12px;
+  display: grid;
+  place-items: center;
+}
+.wallet-modal a.bridge-primary-cta {
+  color: #092822;
+  text-decoration: none;
+  margin: 0;
+}
+.protocol-tools {
+  margin: 20px 2px 12px;
+  min-height: 40px;
+}
+.protocol-tools h2,
+.bridge-shell .shared-bridge-history h2 {
+  font-size: 19px;
+  margin: 0;
+  letter-spacing: -0.5px;
+}
+.protocol-tools button,
+.bridge-shell .shared-bridge-history button {
+  border-color: var(--edge);
+  background: var(--panel);
+  color: #bfced1;
+}
+.bridge-shell
+  :is(
+    .bridge-transfer-card,
+    .shared-bridge-history,
+    .bridge-route-summary,
+    .bridge-finder-panel,
+    .bridge-tracker-panel,
+    .bridge-advanced-drawer,
+    .zeta-form
+  ) {
+  border-radius: 18px;
+  background: var(--panel);
+  border: 1px solid var(--edge);
+  box-shadow: none;
+}
+.bridge-shell .bridge-transfer-card,
+.bridge-shell .zeta-form {
+  padding: 20px;
+}
+.bridge-shell .bridge-quick-route {
+  min-height: 44px;
+  border-radius: 12px;
+}
+.bridge-shell .bridge-primary-cta {
+  margin-top: 14px;
+  border-radius: 14px;
+  box-shadow: none;
+  background: var(--accent);
+  color: #0b2722;
+  border: none;
+  font-weight: 750;
+}
+.bridge-shell .bridge-primary-cta:disabled {
+  background: #1e2a31;
+  color: #8ea1a9;
+}
+.bridge-shell .bridge-transfer-mode {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  width: 100%;
+  max-width: none;
+  border-radius: 13px;
+  margin: 0 0 12px;
+  background: var(--panel);
+  border-color: var(--edge);
+}
+.bridge-shell .bridge-transfer-mode button {
+  border-radius: 9px;
+  font-size: 13px;
+  min-height: 41px;
+}
+.bridge-shell .bridge-transfer-mode button.active {
+  color: var(--accent);
+  background: #213e3d;
+  box-shadow: none;
+}
+.bridge-shell .orochi-page {
+  max-width: none;
+}
+.bridge-shell .wrap-switch {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.bridge-shell .wrap-choices {
+  display: block;
+  margin: 16px 0 0;
+}
+.wrap-choices .ccip-picker-menu {
+  padding: 8px;
+}
+.wrap-choices .ccip-picker-menu button {
+  padding: 10px;
+}
+.bridge-shell .orochi-details summary {
+  cursor: pointer;
+  padding-block: 5px;
+}
+.bridge-shell .orochi-details code {
+  overflow-wrap: anywhere;
+}
+.bridge-shell .orochi-details > p code {
+  display: block;
+}
+.bridge-shell .bridge-amount-row > span {
+  flex: none;
+  white-space: nowrap;
+  color: var(--muted-text);
+  font-size: 13px;
+}
+.bridge-shell .orochi-details > div:has(code) {
+  display: grid;
+  gap: 4px;
+  justify-content: stretch;
+}
+.bridge-shell .orochi-details code {
+  text-align: left;
+  color: var(--ink);
+  font-size: 12px;
+}
+.bridge-shell .bridge-connection-state.online i {
+  background: var(--accent);
+  box-shadow: 0 0 0 4px #8ae3c715;
+}
+.bridge-shell .bridge-chain-open,
+.bridge-shell .bridge-amount-actions button,
+.bridge-shell .bridge-picker-search,
+.bridge-shell .bridge-balance-row,
+.bridge-shell .bridge-card-topline,
+.bridge-shell .bridge-custom-toggle,
+.bridge-shell .bridge-connection-state {
+  font-size: 12px;
+}
+.bridge-shell .bridge-amount-actions button,
+.bridge-shell .bridge-chain-open {
+  min-height: 38px;
+}
+.bridge-shell .bridge-token-copy strong {
+  font-size: 19px;
+}
+.bridge-shell .bridge-token-copy small,
+.bridge-shell .bridge-route-metrics strong,
+.bridge-shell .bridge-route-metrics span,
+.bridge-shell .bridge-status-message {
+  font-size: 12px;
+}
+.bridge-shell .bridge-route-metrics span,
+.bridge-shell .bridge-card-topline,
+.bridge-shell .bridge-token-copy small,
+.bridge-shell .bridge-balance-row {
+  color: var(--muted-text);
+}
+.bridge-shell .bridge-swap-overlay {
+  margin: 0;
+}
+.bridge-shell .shared-bridge-history article {
+  border-color: var(--edge);
+  font-size: 14px;
+}
+.bridge-shell .shared-bridge-history article > span {
+  color: var(--accent);
+}
+.bridge-shell .shared-bridge-history summary {
+  color: var(--muted-text);
+  padding-block: 5px;
+  font-size: 13px;
+}
+.bridge-shell .shared-bridge-history header {
+  margin-bottom: 16px;
+}
+.bridge-shell :is(button, a, input, summary):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.bridge-shell
+  :is(.bridge-picker-search, .bridge-recipient-inline, .bridge-input-action input, .bridge-picker-backdrop input) {
+  font-size: 16px;
+}
+@media (max-width: 540px) {
+  .shell-head,
+  .bridge-shell .bridge-content {
+    width: calc(100% - 24px);
+  }
+  .shell-head {
+    height: 64px;
+  }
+  .shell-head h1 {
+    font-size: 23px;
+  }
+  .wallet-line {
+    gap: 8px;
+    flex-wrap: wrap;
+    min-height: 64px;
+  }
+  .wallet-line .wallet-connect {
+    max-width: 58%;
+  }
+  .wallet-line .wallet-address {
+    font-size: 12px;
+  }
+  .bridge-wallets {
+    padding-inline: 12px;
+  }
+  .protocol-tools {
+    margin: 14px 0 10px;
+  }
+  .bridge-shell .bridge-transfer-card,
+  .bridge-shell .zeta-form,
+  .bridge-shell .shared-bridge-history {
+    padding: 14px;
+  }
+  .protocol-tools h2,
+  .bridge-shell .shared-bridge-history h2 {
+    font-size: 17px;
+  }
+  .bridge-shell .wallet-line button,
+  .protocol-tools button {
+    padding: 8px;
+    font-size: 12px;
+  }
+  .bridge-shell .wallet-line .wallet-address,
+  .bridge-shell .wallet-line .wallet-other {
+    padding-inline: 0;
+  }
+  .bridge-shell .bridge-token-copy strong {
+    font-size: 17px;
+  }
+  .bridge-shell .bridge-amount-row input {
+    font-size: 25px;
+  }
+  .bridge-shell .bridge-chain-open {
+    font-size: 11px;
+  }
+  .bridge-shell .bridge-card-topline {
+    letter-spacing: 0;
+    gap: 5px;
+  }
+  .bridge-shell .bridge-picker-panel {
+    max-height: 85dvh;
+  }
+  .wallet-overlay {
+    align-items: end;
+    padding-bottom: max(16px, env(safe-area-inset-bottom));
+  }
+}
+@media (max-width: 370px) {
+  .wallet-icon {
+    width: 26px;
+    height: 26px;
+  }
+  .wallet-line {
+    font-size: 13px;
+  }
+}
+
+.bridge-shell .layer-tools,.recent-routes header,.recent-route b,.recent-route small,.option-mark,
+.sol-title,.sol-summary,.asset-filters,.sol-contract {
+  display:flex;
+  align-items:center;
+  gap:9px;
+  min-width:0;
+}
+.bridge-shell .layer-tools {gap:6px}
+.bridge-shell .layer-tools button {padding:9px 12px; min-height:40px}
+.bridge-shell .advanced-toggle span {margin-left:4px;color:#aec3c5;font-size:12px}
+.bridge-shell .advanced-toggle.changed {border-color:#62b69e}
+.bridge-shell .advanced-toggle.changed span {color:var(--accent)}
+.bridge-shell .advanced-toggle[aria-expanded=true] {
+  background:var(--accent); color:#0d2721; border-color:var(--accent);
+}
+.bridge-shell .advanced-toggle[aria-expanded=true] span {color:#163b32}
+.bridge-shell #layer-advanced {border:1px solid #509881; margin:0 0 18px; background:#101f21;}
+.bridge-shell #layer-advanced label {font-size:13px}
+.bridge-shell .close-advanced,.recent-routes header button,.recent-routes p button {
+  background:none; color:var(--accent); font-size:13px; border:0; padding:6px 0;
+}
+.bridge-shell .close-advanced {margin-top:12px;width:100%;border-top:1px solid #31524f;padding:12px 0 0}
+.bridge-shell .recent-routes {display:grid; gap:7px; margin-bottom:15px}
+.recent-routes header,.sol-title {justify-content:space-between}
+.recent-routes header {color:var(--muted-text);font-size:12px;padding:0 3px}
+.bridge-shell .recent-route {
+  margin:0; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,2fr) minmax(0,1fr);
+  min-height:50px; padding:9px 14px; font-weight:600; gap:6px; font-size:14px;
+}
+.bridge-shell .recent-route:hover,.bridge-shell .recent-route:focus-visible {border-color:var(--accent);background:#14312e}
+.recent-route b {text-align:left}
+.bridge-shell .recent-route>span {color:#b3cbc9;font-size:13px;line-height:1.35}
+.recent-route small {color:#8ed7c3;justify-content:flex-end;font-size:11px}
+.recent-route i {font-style:normal;font-size:16px}
+.recent-routes p {font-size:13px;color:#d2eae5;margin:2px 0}
+.bridge-mark {
+  --size:30px; position:relative; display:inline-flex; flex:0 0 var(--size);
+  width:var(--size);height:var(--size);vertical-align:middle;isolation:isolate;
+}
+.bridge-mark>img,.bridge-mark>.mark-letters,.mark-badge>img,.mark-badge>.mark-letters {
+  display:block; width:100%;height:100%;object-fit:contain;aspect-ratio:1;
+  border-radius:26%; background:#17242b;
+}
+.bridge-mark.coin>img,.bridge-mark.coin>.mark-letters {border-radius:50%}
+.bridge-shell .bridge-mark .mark-letters {display:grid;place-items:center;background:#223a42;color:#b6e7e1;line-height:1;font-size:calc(var(--size)*.38);font-weight:750}
+.bridge-mark .mark-badge {
+  position:absolute;right:-10%;bottom:-8%;width:54%;height:54%;border:1.5px solid #0a131a;border-radius:28%;
+  background:#121d23;overflow:hidden;
+}
+.bridge-shell .bridge-mark .mark-badge .mark-letters {font-size:7px}
+.recent-route .bridge-mark {--size:26px}
+.bridge-token-selector>.bridge-mark {--size:42px}
+.bridge-shell .option-mark {gap:11px; text-align:left; white-space:normal; line-height:1.25}
+.ccip-picker .option-mark>.bridge-mark {--size:25px}
+.ccip-picker>button {align-items:center; gap:5px; min-width:0}
+.ccip-picker>button>:first-child {min-width:0}
+.bridge-shell .ccip-picker-menu [role=option] {display:flex;align-items:center;justify-content:space-between;gap:9px;padding:10px}
+.ccip-picker-menu .picker-detail {color:var(--muted-text);font-size:11px;flex:1;text-align:right;}
+.sol-title {margin-bottom:18px}
+.sol-title button {font-size:12px}
+.sol-layer .sol-contract {border-top:1px solid var(--edge);margin:9px 0;padding-top:12px;flex-wrap:wrap}
+.sol-contract span {font-size:13px;color:var(--muted-text);flex:1}
+.sol-layer .sol-contract code {order:3;flex:0 0 100%;font-size:12px;overflow-wrap:anywhere;user-select:all}
+.sol-summary {margin:24px 0 8px}
+.sol-summary>span:last-child {margin-left:auto;text-align:right;color:var(--accent)}
+.sol-layer p {font-size:13px;color:var(--muted-text);line-height:1.6}
+.sol-layer a.bridge-primary-cta {display:grid;place-items:center;color:#092822;text-decoration:none}
+.bridge-shell .bridge-asset-picker {background:#111a20;max-height:min(710px,90dvh);padding:17px;gap:13px}
+.bridge-shell .bridge-asset-picker>input {font-size:16px;min-height:46px}
+.bridge-shell .bridge-picker-list {gap:2px;grid-auto-rows:min-content;align-content:start}
+.bridge-shell .bridge-picker-item {
+  display:grid; grid-template-columns:36px minmax(0,1fr) auto; gap:10px; padding:10px 9px;
+  background:none;border:1px solid transparent;border-radius:12px;align-items:center;min-height:56px;
+}
+.bridge-shell .bridge-picker-item:is(:hover,:focus-visible) {background:#091115;border-color:#263840}
+.bridge-shell .bridge-picker-item strong {font-size:15px;color:#f1f5f7}
+.bridge-shell .bridge-picker-item small,.bridge-shell .bridge-picker-item em,.bridge-shell .bridge-picker-item>code {font-size:12px;line-height:1.4;color:var(--muted-text)}
+.bridge-shell .bridge-picker-item em {font-style:normal;color:#8ae3c7}
+.asset-filters {flex-shrink:0;overflow-x:auto;scrollbar-width:thin;padding-bottom:3px}
+.asset-filters button {flex:none;min-width:41px;min-height:41px;display:grid;place-items:center;background:#0c1319;border:1px solid var(--edge);border-radius:11px;color:var(--ink);padding:5px}
+.asset-filters button[aria-pressed=true] {border-color:var(--accent);background:#16332d;color:var(--accent)}
+.asset-filters .bridge-mark {--size:27px}
+@media(max-width:500px) {
+  .bridge-shell .protocol-tools {gap:5px;flex-wrap:wrap;margin:15px 0 10px}
+  .bridge-shell .protocol-tools h2 {font-size:16px;letter-spacing:-.6px}
+  .bridge-shell .layer-tools {margin-left:auto;gap:5px}
+  .bridge-shell .layer-tools button {padding:8px;font-size:12px}
+  .bridge-shell .advanced-toggle span {font-size:11px;margin-left:1px}
+  .bridge-shell .recent-route {padding:9px 10px;min-height:52px}
+  .bridge-shell .recent-route>span {font-size:12px;text-align:right}
+  .recent-route b {font-size:13px;gap:8px}
+  .recent-route small i {font-size:14px}
+  .bridge-shell .recent-route b {flex-wrap:wrap}
+  .bridge-shell .recent-route {grid-template-columns:minmax(0,1.1fr) minmax(0,1.8fr) 60px}
+  .recent-route small {font-size:10px;gap:3px;flex-wrap:wrap}
+  .bridge-shell .bridge-picker-item {gap:8px;grid-template-columns:32px minmax(0,1fr) auto}
+  .bridge-shell .bridge-picker-item>code {font-size:10px}
+  .ccip-picker .option-mark>.bridge-mark {--size:21px}
+  .bridge-shell .option-mark {gap:7px;font-size:13px}
+}
+.bridge-shell .bridge-picker-item em {grid-column:3;grid-row:1;justify-self:end;white-space:nowrap;border:0;background:none;padding:0}
+.bridge-mark img[src*="/c-hyper"],.bridge-mark img[src*="/c-canton"] {background:#b6eee1}
+.bridge-shell .bridge-chain-picker .bridge-picker-item {min-height:53px;padding-block:7px}
+.bridge-shell .bridge-asset-picker button:disabled {opacity:.55;cursor:not-allowed}
+.bridge-shell .sol-layer .ccip-picker-menu [role=option] {flex-wrap:wrap}
+.bridge-shell .sol-layer .ccip-picker-menu .picker-detail {min-width:70px}
+.bridge-shell .sol-layer .ccip-pair:has([aria-expanded=true]) {grid-template-columns:minmax(0,1fr)}
+.bridge-shell .sol-layer .sol-contract code {font-size:13px}
+.bridge-shell .sol-layer .sol-title {margin-bottom:18px}
+.bridge-shell .sol-layer .ccip-pair {margin:0 0 12px}
+.bridge-shell #layer-advanced .bridge-section-title small {color:#92b9b0;font-size:12px}
+.bridge-shell #layer-advanced input:not([type=checkbox]) {font-size:14px}
+.wallet-icon.rabby,.wallet-icon.jupiter {
+  width:36px; height:36px; overflow:visible; border-radius:11px;
+  background:#0b1017; box-shadow:inset 0 0 0 1px #ffffff14;
+}
+.wallet-icon.rabby {background:#232844}
+.wallet-icon.rabby img,.wallet-icon.jupiter img {display:block;width:100%;height:100%;object-fit:contain;border-radius:inherit}
+.wallet-icon .wallet-initials {font-size:12px;line-height:1;letter-spacing:.02em}
+.wallet-icon:is(.other,.sol):has(img) {background:transparent}
+.wallet-picker .wallet-icon .wallet-initials {font-size:10px}
+.wallet-icon.online::after {right:-3px;bottom:-3px}
+.wallet-modal h2 {display:flex;gap:10px;align-items:center}
+.wallet-line .wallet-options {
+  background:transparent;border:0;justify-self:start;color:var(--ink);
+  font-size:inherit;padding:0;min-height:0;line-height:1.45;font-weight:700;text-align:left
+}
+.wallet-line .wallet-options span {font-size:12px;color:var(--muted-text)}
+.wallet-line .wallet-options:hover {color:var(--accent)}
+.wallet-line .wallet-connect {min-width:134px}
+.wallet-extra {display:flex;flex-wrap:wrap;gap:8px;align-items:center;border-top:1px solid var(--edge);padding:12px 0}
+.wallet-extra small {color:var(--muted-text);flex:1;min-width:150px}
+.wallet-extra button {padding:8px 10px;min-height:40px;color:var(--accent);background:#172e2d;border:1px solid #355651;border-radius:10px}
+.wallet-extra button:disabled {opacity:.5}
+@media(max-width:500px) {
+  .bridge-shell .wallet-line .wallet-options {padding:0;font-size:13px;min-height:22px}
+  .bridge-shell .wallet-line .wallet-connect {min-width:121px}
+  .wallet-icon.rabby,.wallet-icon.jupiter {width:32px;height:32px;border-radius:10px}
+  .wallet-line .wallet-label {min-width:72px}
+  .bridge-shell .wallet-line:has(.wallet-address + .wallet-connect) {display:grid; grid-template-columns:32px minmax(0,1fr) auto;gap:4px 9px}
+  .bridge-shell .wallet-line .wallet-address:has(+ .wallet-connect) {grid-row:1;grid-column:3;text-align:right;white-space:nowrap}
+  .bridge-shell .wallet-line .wallet-address + .wallet-connect {grid-row:2;grid-column:2/-1;justify-self:stretch;max-width:none;min-height:40px}
+}
+@media(max-width:350px) {
+  .bridge-shell .wallet-line .wallet-connect {font-size:11px;min-width:0;width:114px}
+  .wallet-line .wallet-label {font-size:12px}
+}
+.wallet-icon img {width:100%;height:100%;border-radius:inherit;object-fit:contain}
+.wallet-line .wallet-label .wallet-options {
+  display:grid;grid-template-columns:minmax(0,auto) 14px;align-items:center;gap:0 5px;
+  min-height:44px;max-width:100%;border-radius:5px
+}
+.wallet-line .wallet-options b,.wallet-line .wallet-options small {white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.wallet-line .wallet-options small {grid-column:1/-1;font-weight:500}
+.wallet-line .wallet-options[aria-expanded=true],.wallet-line .wallet-options[aria-expanded=true] span {color:var(--accent)}
+.wallet-line .wallet-disconnect {font-size:12px;min-width:44px;padding:7px 9px;background:#19242b;border-color:#354550;color:#c3d2dd}
+.wallet-line .wallet-disconnect:hover {border-color:#ae7063;color:#ffc2b2}
+.wallet-picker {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-bottom:1px solid var(--edge);padding:15px 0}
+.wallet-picker > :is(strong,small,p,.wallet-catalog) {grid-column:1/-1}
+.wallet-picker>strong {font-size:14px}
+.wallet-picker > strong + button,.wallet-picker > p ~ button {grid-column:1/-1}
+.wallet-picker > button:has(small) {grid-column:1/-1}
+.wallet-picker>small {font-size:12px;line-height:1.55;word-break:keep-all;padding-top:3px}
+.wallet-picker code {display:block;overflow-wrap:anywhere}
+.wallet-picker button,.wallet-picker a {
+  color:var(--ink);background:#17252e;display:flex;align-items:center;gap:8px;text-align:left;
+  min-height:46px;font:inherit;font-size:13px;font-weight:600;line-height:1.4;cursor:pointer;overflow-wrap:anywhere;
+  border-radius:10px;border:1px solid #344552;padding:8px 10px;text-decoration:none
+}
+.wallet-picker .wallet-icon {width:25px;height:25px;border-radius:7px;font-size:9px}
+.wallet-picker button small {font-size:11px;min-width:0;flex:0 0 auto;margin-left:auto}
+.wallet-picker .wallet-catalog {color:var(--accent);justify-content:space-between;background:#142e2d}
+.wallet-picker :is(a,button):hover {border-color:var(--accent)}
+@media(max-width:560px) {
+  .bridge-shell .wallet-line:has(.wallet-address) {
+    display:grid;grid-template-columns:32px minmax(0,1fr) auto auto;gap:4px 7px
+  }
+  .bridge-shell .wallet-line:has(.wallet-address) .wallet-connect {
+    grid-row:2;grid-column:2/-1;justify-self:stretch;width:auto;max-width:none
+  }
+  .bridge-shell .wallet-line .wallet-address {white-space:nowrap;font-size:12px}
+  .bridge-shell .wallet-line .wallet-label {min-width:0}
+  .bridge-shell .wallet-line .wallet-options small {font-size:11px}
+  .bridge-shell .wallet-picker :is(a,button) {font-size:12px;padding:8px;gap:6px}
+}
+@media(max-width:350px) {
+  .bridge-shell .wallet-line:has(.wallet-address) {grid-template-columns:28px minmax(0,1fr) auto auto;column-gap:6px}
+  .bridge-shell .wallet-line:has(.wallet-address) .wallet-icon {width:28px;height:28px}
+  .bridge-shell .wallet-line .wallet-address {font-size:11px}
+  .bridge-shell .wallet-line .wallet-disconnect {padding-inline:6px}
+}
+.public-notice {font-size:12px;line-height:1.65;color:var(--muted-text);padding:10px 4px 0;word-break:keep-all}
+.public-notice summary{cursor:pointer;width:fit-content}
+.public-notice p{margin:7px 0}
+.public-notice[open] summary{color:var(--accent)}
